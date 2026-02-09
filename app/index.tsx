@@ -9,7 +9,7 @@ function Login() {
   return (
     <View style={styles.container}>
       <Text>Mail Delivery</Text>
-      <TouchableOpacity onPress={() => router.replace('/(dashboard)')}>
+      <TouchableOpacity onPress={() => router.replace('/(dashboard)/(tabs)')}>
         <Text style={styles.link}>Go To Home</Text>
       </TouchableOpacity>
     </View>

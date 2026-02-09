@@ -4,20 +4,28 @@ import { Colors } from '@/constants/theme';
 import React from 'react';
 import { Image, StyleSheet, Text, View } from 'react-native';
 
-const Header = () => {
+interface IProps {
+  title: string;
+  subTitle?: string;
+}
+
+const Header = ({ title, subTitle }: IProps) => {
   return (
     <View style={styles.container}>
       <View style={styles.header}>
         <View>
-          <Text style={styles.title}>Welcome Back John!!!</Text>
-          <Text style={styles.subtitle}>Ready to deliver</Text>
+          <Text style={styles.title}>{title}</Text>
+          {subTitle && <Text style={styles.subtitle}>{subTitle}</Text>}
         </View>
 
         <Image
           source={{ uri: 'https://i.pravatar.cc/100' }}
           style={styles.avatar}
+          resizeMode="cover"
         />
       </View>
+
+      <View style={styles.shape} />
     </View>
   );
 };
@@ -32,8 +40,8 @@ const styles = StyleSheet.create({
   header: {
     backgroundColor: Colors.Primary,
     paddingHorizontal: 25,
-    paddingVertical: 40,
-
+    height: 100,
+    paddingTop: 30,
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
@@ -57,5 +65,23 @@ const styles = StyleSheet.create({
     width: 44,
     height: 44,
     borderRadius: 22,
+  },
+  shape: {
+    width: 0,
+    height: 0,
+    backgroundColor: 'transparent',
+
+    borderTopWidth: 30,
+    borderLeftWidth: 60,
+
+    borderTopColor: 'transparent',
+    borderLeftColor: Colors.Primary,
+    zIndex: 50,
+
+    position: 'absolute',
+    bottom: -20,
+    right: 0,
+
+    transform: [{ rotate: '180deg' }],
   },
 });
