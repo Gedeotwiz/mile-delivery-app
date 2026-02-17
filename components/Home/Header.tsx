@@ -34,7 +34,7 @@ export default Header;
 
 const styles = StyleSheet.create({
   container: {
-    backgroundColor: Colors.Black,
+    backgroundColor: Colors.ThreeZero,
   },
 
   header: {

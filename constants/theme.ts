@@ -12,4 +12,5 @@ export enum Colors {
   Zero = '#003A2A',
   ZeroSix = '#06E454',
   ThreeZero = '#303B54',
+  FourSeven = '#4776DB',
 }

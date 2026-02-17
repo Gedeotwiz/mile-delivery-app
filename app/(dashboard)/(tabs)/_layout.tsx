@@ -14,20 +14,24 @@ const MileDeliveryTabsLayout = () => {
     <Tabs
       screenOptions={() => {
         return {
+          sceneContainerStyle: {
+            backgroundColor: Colors.Black,
+          },
           tabBarActiveTintColor: Colors.FThreeb,
+          tabBarInactiveTintColor: Colors.White,
           tabBarStyle: {
             backgroundColor: Colors.Primary,
             height: 70,
             paddingBottom: 8,
             paddingTop: 8,
             borderTopLeftRadius: 40,
+            overflow: 'hidden',
           },
           tabBarItemStyle: {
             paddingVertical: 0,
           },
           tabBarLabelStyle: {
             marginBottom: 0,
-            color: Colors.White,
           },
         };
       }}

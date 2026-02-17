@@ -1,10 +1,5 @@
-import { Layout } from '@ui-kitten/components';
-import { Text } from 'react-native';
+import { Profile } from '@/components/Profile';
 const ProfileScreen = () => {
-  return (
-    <Layout style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
-      <Text>Welcome to profile</Text>
-    </Layout>
-  );
+  return <Profile />;
 };
 export default ProfileScreen;
